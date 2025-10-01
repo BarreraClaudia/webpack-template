@@ -37,6 +37,7 @@ Make sure you have all your work committed `git status`
 
   git checkout main
 
+  # If redeploying ٩(｡•́‿•̀｡)۶
   git push
 ```
 
