@@ -1,5 +1,5 @@
 import './styles/styles.css';
-import { greeting } from './greeting.js';
+import { greeting } from './modules/greeting.js';
 import iconSrc from './assets/imgs/icon.png';
 
 console.log(greeting);
